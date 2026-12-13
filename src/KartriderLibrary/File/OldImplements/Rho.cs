@@ -42,7 +42,7 @@ namespace KartLibrary.File
             this.FileName = FileName;
             BinaryReader reader = new BinaryReader(baseStream);
             FileInfo fileInfo = new FileInfo(FileName);
-            RhoFileKey = RhoKey.GetRhoKey(fileInfo.Name.Replace(".rho", ""));
+            RhoFileKey = RhoKey.GetRhoKey(Path.GetFileNameWithoutExtension(FileName));
             // Read Magic String
             byte[] magicStrBytes = reader.ReadBytes(0x22);
             string magicStr = Encoding.GetEncoding("UTF-16").GetString(magicStrBytes);
@@ -118,6 +118,8 @@ namespace KartLibrary.File
             {
                 RhoDirectory curDir = processQueue.Dequeue();
                 byte[] dirData = reader.ReadBlock(this, curDir.DirIndex, RhoKey.GetDirectoryDataKey(RhoFileKey));
+                if (dirData is null)
+                    continue;
 
                 curDir.GetFromDirInfo(dirData);
                 foreach (RhoDirectory subdir in curDir.GetDirectories())
@@ -146,6 +148,8 @@ namespace KartLibrary.File
         {
             BinaryReader reader = new BinaryReader(baseStream);
             byte[] output = reader.ReadBlock(this, BlockIndex, Key);
+            if (output is null)
+                return null;
             uint adler = Adler.Adler32(0, output, 0, output.Length);
             return output;
         }

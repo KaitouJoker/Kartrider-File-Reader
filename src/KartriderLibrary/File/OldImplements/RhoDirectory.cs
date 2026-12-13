@@ -15,8 +15,8 @@ namespace KartLibrary.File
         public Rho BaseRho { get; set; }
         public string DirectoryName { get; set; }
         public RhoDirectory Parent { get; set; }
-        public Dictionary<string, RhoDirectory> Directories { get; private set; }
-        public Dictionary<string, RhoFileInfo> Files { get; private set; }
+        public Dictionary<string, RhoDirectory> Directories { get; private set; } = new Dictionary<string, RhoDirectory>();
+        public Dictionary<string, RhoFileInfo> Files { get; private set; } = new Dictionary<string, RhoFileInfo>();
         internal uint DirIndex { get; set; }
         public RhoDirectory(Rho BaseRho)
         {
@@ -27,6 +27,13 @@ namespace KartLibrary.File
 
         internal void GetFromDirInfo(byte[] DirInfoData)
         {
+            if (DirInfoData == null || DirInfoData.Length == 0)
+            {
+                Directories = new Dictionary<string, RhoDirectory>();
+                Files = new Dictionary<string, RhoFileInfo>();
+                return;
+            }
+
             using (MemoryStream ms = new MemoryStream(DirInfoData))
             {
                 BinaryReader msReader = new BinaryReader(ms);
