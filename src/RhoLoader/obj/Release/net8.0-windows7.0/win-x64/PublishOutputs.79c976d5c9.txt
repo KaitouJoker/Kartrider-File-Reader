@@ -1,0 +1,6 @@
+D:\programming language\pythun\Github\Kartrider-File-Reader\publish\RhoLoader\Lang\en-us.json
+D:\programming language\pythun\Github\Kartrider-File-Reader\publish\RhoLoader\Lang\ko-kr.json
+D:\programming language\pythun\Github\Kartrider-File-Reader\publish\RhoLoader\Lang\zh-cn.json
+D:\programming language\pythun\Github\Kartrider-File-Reader\publish\RhoLoader\Lang\zh-tw.json
+D:\programming language\pythun\Github\Kartrider-File-Reader\publish\RhoLoader\Setting.json
+D:\programming language\pythun\Github\Kartrider-File-Reader\publish\RhoLoader\RhoLoader.exe
