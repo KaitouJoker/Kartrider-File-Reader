@@ -1,0 +1,13 @@
+D:\programming language\pythun\Github\Kartrider-File-Reader\src\KartriderLibrary\bin\Debug\net7.0\KartLibrary.deps.json
+D:\programming language\pythun\Github\Kartrider-File-Reader\src\KartriderLibrary\bin\Debug\net7.0\KartLibrary.dll
+D:\programming language\pythun\Github\Kartrider-File-Reader\src\KartriderLibrary\bin\Debug\net7.0\KartLibrary.pdb
+D:\programming language\pythun\Github\Kartrider-File-Reader\src\KartriderLibrary\obj\Debug\net7.0\KartLibrary.csproj.AssemblyReference.cache
+D:\programming language\pythun\Github\Kartrider-File-Reader\src\KartriderLibrary\obj\Debug\net7.0\KartLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\programming language\pythun\Github\Kartrider-File-Reader\src\KartriderLibrary\obj\Debug\net7.0\KartLibrary.AssemblyInfoInputs.cache
+D:\programming language\pythun\Github\Kartrider-File-Reader\src\KartriderLibrary\obj\Debug\net7.0\KartLibrary.AssemblyInfo.cs
+D:\programming language\pythun\Github\Kartrider-File-Reader\src\KartriderLibrary\obj\Debug\net7.0\KartLibrary.csproj.CoreCompileInputs.cache
+D:\programming language\pythun\Github\Kartrider-File-Reader\src\KartriderLibrary\obj\Debug\net7.0\KartLibrary.sourcelink.json
+D:\programming language\pythun\Github\Kartrider-File-Reader\src\KartriderLibrary\obj\Debug\net7.0\KartLibrary.dll
+D:\programming language\pythun\Github\Kartrider-File-Reader\src\KartriderLibrary\obj\Debug\net7.0\refint\KartLibrary.dll
+D:\programming language\pythun\Github\Kartrider-File-Reader\src\KartriderLibrary\obj\Debug\net7.0\KartLibrary.pdb
+D:\programming language\pythun\Github\Kartrider-File-Reader\src\KartriderLibrary\obj\Debug\net7.0\ref\KartLibrary.dll
